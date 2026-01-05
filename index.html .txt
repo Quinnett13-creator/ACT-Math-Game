@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>ACT Math Mini Game</title>
+<style>
+body {
+  font-family: Arial;
+  background: #fff8e7;
+  text-align: center;
+  padding: 20px;
+}
+.question {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 20px auto;
+  max-width: 500px;
+  box-shadow: 0 4px 10px rgba(0,0,0,.1);
+}
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background: #f2c94c;
+  border: none;
+  border-radius: 8px;
+}
+.answer {
+  display: none;
+  margin-top: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>ACT Math Mini Game 🎮</h1>
+
+<div class="question">
+<h3>Area</h3>
+<p>A square is circumscribed about a circle of radius 7. Find the area.</p>
+<button onclick="show(1)">Show Answer</button>
+<div class="answer" id="a1">✔ Answer: <b>196</b><br>Diameter = 14 → 14²</div>
+</div>
+
+<div class="question">
+<h3>Complex Numbers</h3>
+<p>(-3i + 4)(3i + 4)</p>
+<button onclick="show(2)">Show Answer</button>
+<div class="answer" id="a2">✔ Answer: <b>25</b></div>
+</div>
+
+<div class="question">
+<h3>Difference of Squares</h3>
+<p>2021² − 2020²</p>
+<button onclick="show(3)">Show Answer</button>
+<div class="answer" id="a3">✔ Answer: <b>4041</b></div>
+</div>
+
+<div class="question">
+<h3>Logarithms</h3>
+<p>If ln x = 2, find x.</p>
+<button onclick="show(4)">Show Answer</button>
+<div class="answer" id="a4">✔ Answer: <b>e²</b></div>
+</div>
+
+<div class="question">
+<h3>Patterns</h3>
+<p>330th digit of repeating decimal 4.6738</p>
+<button onclick="show(5)">Show Answer</button>
+<div class="answer" id="a5">✔ Answer: <b>7</b></div>
+</div>
+
+<div class="question">
+<h3>Combinations</h3>
+<p>3 sandwiches, 3 soups, 4 salads, 2 drinks</p>
+<button onclick="show(6)">Show Answer</button>
+<div class="answer" id="a6">✔ Answer: <b>72</b></div>
+</div>
+
+<script>
+function show(n){
+  document.getElementById("a"+n).style.display = "block";
+}
+</script>
+
+</body>
+</html>
